@@ -1,8 +1,0 @@
-{
-  "model_name": "adrian-1.0",
-  "provider": "internal",
-  "architecture": "human",
-  "response_mode": "manual",
-  "knowledge_source": "google_search",
-  "availability": "operator_dependent"
-}
